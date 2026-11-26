@@ -23,7 +23,7 @@ hl.on("hyprland.start", function()
   hl.exec_cmd("thunderbird")
   hl.exec_cmd("steam")
   hl.exec_cmd("vesktop --enable-features=UseOzonePlatform --ozone-platform=wayland")
-  hl.exec_cmd(os.getenv("HOME") .. "/.cargo/bin/wppr scrape")
+  hl.exec_cmd("wppr scrape")
   hl.exec_cmd("easyeffects --gapplication-service")
 
   hl.exec_cmd("wooting-bg-service")

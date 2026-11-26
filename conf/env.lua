@@ -30,3 +30,6 @@ hl.env("PROTON_NVIDIA_LIBS", "1")
 hl.env("PROTON_NO_WM_DECORATION", "1")
 -- hl.env("PROTON_LOCAL_SHADER_CACHE", "0")
 -- hl.env("PROTON_ENABLE_MEDIACONV", "1")
+
+-- This one for mpv idk why
+hl.env("WAYLAND_DISPLAY", "wayland-1")
